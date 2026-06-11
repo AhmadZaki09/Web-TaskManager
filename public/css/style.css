@@ -1,0 +1,42 @@
+.indexbody {
+    background-color: #FBF3D5;
+}
+
+.sidebar a {
+    display: block;
+    color: black !important;
+}
+
+.btn a {
+    color: white !important;
+}
+
+a {
+    text-decoration: none !important;
+}
+
+.sidebar {
+    position: sticky;
+    top: 56px;
+    background-color: #D6DAC8;
+    border-right: 7px solid #7d7f72;
+    height: calc(100vh - 56px);
+    transition: background 0.3s;
+}
+
+.sidebar a:hover {
+    background: #84857c;
+    border-radius: 5px;
+}
+
+.sidebar i {
+    font-size: 18px;
+}
+
+.content {
+    min-height: 200vh;
+}
+
+.row1 {
+    align-items: flex-start;
+}
